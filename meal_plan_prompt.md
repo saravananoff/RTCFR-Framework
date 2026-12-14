@@ -1,4 +1,4 @@
-# USER PROFILE (Edit this section before running)
+# USER PROFILE
 - **Age & Gender:** 43, Male [e.g., 32, Female]
 - **Activity Level:**  IT consultant Job, 1 hour walk in trend mile per day[e.g., Sedentary office job, 30-minute brisk walk 4x/week]
 - **Weekday Cooking Time:** Max 30 minutes in the morning and 30 minutes in evening. Left overs allowed[e.g., Max 30 minutes in the morning; leftovers allowed for lunch]
