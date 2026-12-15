@@ -1,0 +1,31 @@
+{
+
+"scale_prompt": {
+
+"subject": "A vibrant ensemble of Tamil Nadu performing artists together in one frame — a female Bharatanatyam dancer in red-and-gold Kanchipuram silk with temple jewelry and ankle bells; a male Karakattam dancer balancing a tall flower-crowned karagam pot on his head; a group of parai folk drummers in white veshti with red borders carrying round frame drums; and a silambam martial artist in red-and-white dress wielding a long bamboo staff",
+
+"composition": "Wide panoramic group shot arranged in a layered semicircle — Bharatanatyam dancer front-left in araimandi pose, Karakattam dancer front-right mid-spin, silambam artist at center-back with staff raised high as the focal apex, parai drummers fanning along the left and right edges; balanced symmetry with clear depth layers (foreground dancers, mid-ground drummers, background architecture)",
+
+"action": "All performing simultaneously — the Bharatanatyam dancer holding an expressive mudra, the Karakattam dancer balancing the pot while swaying, the drummers striking the parai in unison with motion-blurred sticks, and the silambam artist spinning the bamboo staff in a blurred arc overhead",
+
+"location": "An open temple courtyard during a grand festival at golden hour, carved granite gopuram and pillars behind, mango-leaf thoranam strung overhead, kolam patterns and a lit brass kuthu vilakku lamp on the ground",
+
+"aesthetic": "Rich, warm, celebratory palette of reds, golds, and earthy tones; cinematic depth and rim lighting; dust and jasmine petals catching the light; highly detailed photorealism with a sense of rhythmic energy and cultural grandeur"
+
+},
+
+"negative_prompt": "cluttered overlapping figures, distorted hands or faces, extra limbs, merged bodies, falling pot, modern clothing, text, watermark, flat lighting, blurry main subjects",
+
+"render_settings": {
+
+"aspect_ratio": "16:9",
+
+"style": "cinematic photorealism",
+
+"lighting": "golden-hour daylight with warm temple lamp glow and soft rim light",
+
+"detail": "ultra-detailed, sharp focus on all performers, balanced exposure"
+
+}
+
+}

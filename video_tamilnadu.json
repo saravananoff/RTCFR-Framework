@@ -1,0 +1,52 @@
+{
+  "project": "Tamil Nadu Festival Performance — 24s Veo sequence",
+  "global_style_reference": "Keep identical across all three clips: same temple courtyard, same performers and costumes, golden-hour light, cinematic photorealism, warm reds and golds.",
+  "clips": [
+    {
+      "clip": 1,
+      "mode": "text-to-video (base)",
+      "duration_seconds": 8,
+      "scale_prompt": {
+        "subject": "A vibrant Tamil Nadu festival ensemble — a female Bharatanatyam dancer in red-and-gold Kanchipuram silk with temple jewelry and ankle bells at front-left; a male Karakattam dancer balancing a tall flower-crowned karagam pot on his head at front-right; parai folk drummers in white veshti with red borders along the left; Oyilattam dancers in colorful matching costumes waving bright handkerchiefs along the right; a silambam artist in red-and-white dress at center; an audience of Tamil people, men in white veshti and shirts and women in sarees, watching",
+        "composition": "Slow aerial establishing shot craning down into the courtyard, revealing the full ensemble and the surrounding crowd in layered depth",
+        "action": "The parai drumbeat builds as all performers begin moving in rhythm; the camera descends smoothly toward the scene",
+        "location": "An open temple courtyard at golden hour, carved granite gopuram and pillars behind, mango-leaf thoranam overhead, kolam patterns and a lit brass kuthu vilakku on the ground",
+        "aesthetic": "Cinematic photorealism, warm reds and golds, rim lighting, gentle lens flare, drifting dust and jasmine petals"
+      },
+      "audio": "Live Tamil folk percussion led by the parai drum, music contains parai themku thagu thagu thagu thagu"
+    },
+    {
+      "clip": 2,
+      "mode": "extend (continue from clip 1 final frame)",
+      "duration_seconds": 8,
+      "scale_prompt": {
+        "subject": "Same performers and courtyard as the previous clip, continuous — focus shifts to the Bharatanatyam dancer front-left, then the parai drummers on the left, then the Karakattam dancer front-right",
+        "composition": "Smooth eye-level dolly moving left to right across the front performers, then a steady lateral track past the parai drummers to the Karakattam dancer",
+        "action": "The Bharatanatyam dancer strikes an expressive mudra and drops into araimandi; the parai drummers strike in unison with motion-blurred sticks; the Karakattam dancer spins while balancing the pot perfectly",
+        "location": "Same temple courtyard, continuous golden-hour light and background",
+        "aesthetic": "Identical cinematic look — warm tones, rim light, petals in the air, photorealistic"
+      },
+      "audio": "Drum tempo rises; high parai sounds steps synced to the rhythm"
+    },
+    {
+      "clip": 3,
+      "mode": "extend (continue from clip 2 final frame)",
+      "duration_seconds": 8,
+      "scale_prompt": {
+        "subject": "Same scene, continuous — silambam artist at center and the Oyilattam dancers on the right, with the crowd framing the finale",
+        "composition": "Dynamic push-in on the silambam artist, then a reverse crane pulling back and up to a wide celebratory finale",
+        "action": "The silambam artist spins the bamboo staff in a blurred arc overhead as dust catches the light; the camera cranes out to reveal the Oyilattam dancers raising handkerchiefs in a synchronized line, the crowd clapping, petals drifting, ending on the full festival tableau",
+        "location": "Same temple courtyard, golden-hour light, continuous background",
+        "aesthetic": "Grand, warm, photorealistic finish with cinematic depth and a celebratory mood"
+      },
+      "audio": "Parai reaches an energetic peak, crowd cheers and claps, then a brief sustained final beat"
+    }
+  ],
+  "negative_prompt": "parai drummers on the right side, hard jump cuts, distorted hands or faces, extra limbs, merged bodies, falling pot, modern western clothing, text, watermark, flickering, warping, blurry main subjects, empty background, change of costume between clips",
+  "render_settings": {
+    "aspect_ratio": "16:9",
+    "frame_rate": "24fps",
+    "resolution": "1080p",
+    "model": "Veo 3.1"
+  }
+}
